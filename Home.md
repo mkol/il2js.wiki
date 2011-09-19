@@ -1,1 +1,1 @@
-Welcome to the il2js wiki!
+This wiki will soon replace wiki from http://smp.if.uj.edu.pl/~mkol/il2js/
