@@ -2,7 +2,7 @@ Allows creating HTML pages at client-side (during page execution in browser) and
 
 ## Client-side usage
 
-### Simple Ppage example (c#)
+### Simple Page
 
 	[Window("~/Example.html")]
 	public class Example : Window {
@@ -48,8 +48,8 @@ Allows creating HTML pages at client-side (during page execution in browser) and
 			);
 		}
 	}
-
-### Events example (c#)
+	
+### Events
 
 	[Window("~/Example.html")]
 	public class Example : Window {
@@ -76,7 +76,7 @@ Allows creating HTML pages at client-side (during page execution in browser) and
 
 ## Server-side usage
 
-### Simple page example (c#)
+### Simple page
 
 	[Window("~/Example.html", 
 		// This indicates, that page file should be created.
@@ -124,7 +124,7 @@ Allows creating HTML pages at client-side (during page execution in browser) and
 		}
 	}
 
-### Bindings example (c#)
+### Bindings
 
 	[Window("~/Example.html", Render = true)]
 	public class Example : Window {
