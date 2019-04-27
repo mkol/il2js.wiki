@@ -1,6 +1,3 @@
-This wiki will soon replace wiki from http://smp.if.uj.edu.pl/~mkol/il2js/. Information here are yet not complete comparing to original source.
-
-
 IL2JS is .NET Framework, which allows to use any .NET language (for example C#) instead of JavaScript on your HTML page
 
 It generates JavaScript, CSS and HTML files from .NET DLL files. It also allows for simple use of synchronous and asynchronous calls of .NET server-side methods, making AJAX and Comet style applications easier. All code before transformation to JavaScript is statically verified and optimized by .NET compiler, and then optimized to use features specific to JavaScript.
